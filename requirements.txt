@@ -1,0 +1,6 @@
+streamlit
+pandas
+python-pptx
+pdfplumber
+python-docx
+openai
